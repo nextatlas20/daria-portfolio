@@ -1,0 +1,90 @@
+{
+  "full_name": "Daria Kovalenko",
+  "professional_title": "Product Designer (UX/UI)",
+  "location": "Lisbon, Portugal",
+  "tagline": "Designing calm, human-centred digital products",
+  "email": "daria.kovalenko@designmail.com",
+  "links": {
+    "github": "https://github.com/dariakova",
+    "linkedin": "https://www.linkedin.com/in/dariakovalenko"
+  },
+  "education": [
+    {
+      "institution": "Umeå Institute of Design",
+      "degree": "M.A. in Interaction Design",
+      "start_year": 2015,
+      "end_year": 2017
+    },
+    {
+      "institution": "Kyiv National University of Culture and Arts",
+      "degree": "B.A. in Graphic Design",
+      "start_year": 2011,
+      "end_year": 2015
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Lumen Health",
+      "role": "Lead Product Designer",
+      "start_year": 2021,
+      "end_year": null
+    },
+    {
+      "organization": "Fjord Nordics",
+      "role": "Senior Product Designer",
+      "start_year": 2018,
+      "end_year": 2021
+    },
+    {
+      "organization": "Studio Vesna",
+      "role": "UX Designer",
+      "start_year": 2017,
+      "end_year": 2018
+    }
+  ],
+  "projects": [
+    {
+      "title": "Cadence",
+      "year": 2023,
+      "role": "Lead designer",
+      "platform": "iOS and Android"
+    },
+    {
+      "title": "Tidewater",
+      "year": 2022,
+      "role": "Product designer",
+      "platform": "web"
+    },
+    {
+      "title": "Paper Kite",
+      "year": 2020,
+      "role": "UX designer",
+      "platform": "iOS"
+    },
+    {
+      "title": "Atlas Pantry",
+      "year": 2019,
+      "role": "Designer",
+      "platform": "web"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Nordic Design Award (Service Design category)",
+      "year": 2023
+    },
+    {
+      "title": "IxDA Student Award",
+      "year": 2017
+    }
+  ],
+  "skills": [
+    "Accessibility (WCAG 2.2)",
+    "Design Systems",
+    "Figma",
+    "Interaction Design",
+    "Prototyping",
+    "Usability Testing",
+    "User Research"
+  ]
+}
